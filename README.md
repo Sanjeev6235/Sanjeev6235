@@ -98,9 +98,9 @@ I enjoy working across the frontend and backend—from creating interactive user
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sanjeev6235&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub profile statistics"/>
+<img src="https://github-stats-extended.vercel.app/api?username=Sanjeev6235&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub profile statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjeev6235&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used programming languages"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sanjeev6235&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used programming languages"/>
 
 <img src="https://streak-stats.demolab.com/?user=Sanjeev6235&theme=tokyonight&hide_border=true" width="90%" alt="GitHub contribution streak"/>
 
